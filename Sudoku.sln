@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Sudoku", "Sudoku\Sudoku.vbproj", "{007191F2-B50B-4917-BF02-FB9F0CCB5F96}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Sudoku Setap", "Sudoku Setap\Sudoku Setap.vdproj", "{50B42ADB-1565-4311-9817-2672FCBDDDA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{007191F2-B50B-4917-BF02-FB9F0CCB5F96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{007191F2-B50B-4917-BF02-FB9F0CCB5F96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{007191F2-B50B-4917-BF02-FB9F0CCB5F96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{007191F2-B50B-4917-BF02-FB9F0CCB5F96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50B42ADB-1565-4311-9817-2672FCBDDDA3}.Debug|Any CPU.ActiveCfg = Debug
+		{50B42ADB-1565-4311-9817-2672FCBDDDA3}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

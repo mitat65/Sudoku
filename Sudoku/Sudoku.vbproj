@@ -1,0 +1,334 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{007191F2-B50B-4917-BF02-FB9F0CCB5F96}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Sudoku.My.MyApplication</StartupObject>
+    <RootNamespace>Sudoku</RootNamespace>
+    <AssemblyName>Sudoku</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Sudoku.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Sudoku.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Sudoku10.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSudokuNedirVeNasılOynanır.Designer.vb">
+      <DependentUpon>frmSudokuNedirVeNasılOynanır.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSudokuNedirVeNasılOynanır.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTebrikler.Designer.vb">
+      <DependentUpon>frmTebrikler.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmTebrikler.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmYardım.Designer.vb">
+      <DependentUpon>frmYardım.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmYardım.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmYazdır.Designer.vb">
+      <DependentUpon>frmYazdır.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmYazdır.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmÇözümüGöster.Designer.vb">
+      <DependentUpon>frmÇözümüGöster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmÇözümüGöster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Module1.vb" />
+    <Compile Include="Module2.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSudokuNedirVeNasılOynanır.resx">
+      <DependentUpon>frmSudokuNedirVeNasılOynanır.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTebrikler.resx">
+      <DependentUpon>frmTebrikler.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmYardım.resx">
+      <DependentUpon>frmYardım.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmYazdır.resx">
+      <DependentUpon>frmYazdır.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmÇözümüGöster.resx">
+      <DependentUpon>frmÇözümüGöster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Seviye_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Çöz_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Süpürge_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Undo_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Redo_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Kaydet_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Aç_20x20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Yazdır_20x20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Çıkış_20x20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Kitap_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\About_25x25.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stopwatch.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bir_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\İki_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Üc_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dört_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Beş_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Altı_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Yedi_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sekiz_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dokuz_36x36.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete5_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Aç_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Büyüt_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BüyütMat_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\KüçültMat_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Küçült_30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil91.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil13.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Şekil14.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Refresh_22x28.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Yazdır_45x43.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Mitat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Yenile_20x20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sudoku_20x201.png" />
+    <None Include="Resources\Sudoku_22x221.png" />
+    <None Include="Resources\EkranAlıntısı2.png" />
+    <None Include="Resources\Kaydet_22x22.png" />
+    <None Include="Resources\EkranAlıntısı21.png" />
+    <Content Include="Sudoku10.ico" />
+    <Content Include="Sudoku2020.ico" />
+    <Content Include="Sudoku7.ico" />
+    <Content Include="Sudoku6.ico" />
+    <Content Include="Sudoku5.ico" />
+    <None Include="Resources\üzgün.png" />
+    <None Include="Resources\Mutlu.png" />
+    <None Include="Resources\OyunuYenidenBaşlat.png" />
+    <Content Include="Sudoku2.ico" />
+    <Content Include="Sudoku.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
